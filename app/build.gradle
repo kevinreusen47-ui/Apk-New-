@@ -1,0 +1,3 @@
+plugins { id 'com.android.application' }
+android { namespace 'de.sneaker.lager'; compileSdk 35
+ defaultConfig { applicationId 'de.sneaker.lager'; minSdk 23; targetSdk 28; versionCode 1; versionName '1.0' } }
